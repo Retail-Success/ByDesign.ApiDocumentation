@@ -1,6 +1,6 @@
 # ByDesign API
 
-The ByDesign API lets partners and integrations read and write ByDesign data, including inventory, orders, payments, customers, reps, parties and payouts, over HTTPS using JSON.
+**All ByDesign APIs are subject to the [ByDesign API Terms of Use](https://bydesign.com/bydesign-api-terms-of-service/).** The ByDesign API lets partners and integrations read and write ByDesign data, including inventory, orders, payments, customers, reps, parties and payouts, over HTTPS using JSON.
 
 This repository contains everything you need to start calling the API:
 
